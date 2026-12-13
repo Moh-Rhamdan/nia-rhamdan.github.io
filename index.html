@@ -1,11 +1,41 @@
+
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Undangan Nia & Rhamdan</title>
   </head>
+
   <body>
-    <a href="./bukaundangan.html" class="button"> Buka Undangan </a>
+    <p>The Wedding Of</p>
+
+    <h3>Nia & Rhamdan</h3>
+
+    <p>Kepada Yth.</p>
+
+    <!-- Nama tamu akan berubah otomatis -->
+    <h3 id="namaTamu">Tamu Undangan</h3>
+
+    <p>
+      Kami mengundang Anda untuk hadir di hari bahagia kami.
+    </p>
+
+    <!-- Tombol menuju halaman undangan -->
+    <a href="./bukaundangan.html" id="bukaUndangan" class="button">
+      Buka Undangan
+    </a>
+
+    <script>
+      // Mengambil nama tamu dari URL
+      const params = new URLSearchParams(window.location.search);
+
+      const nama = params.get("to") || "Tamu Undangan";
+
+      // Menampilkan nama tamu
+      document.getElementById("namaTamu").textContent = nama;
+
+      
+    </script>
   </body>
 </html>
