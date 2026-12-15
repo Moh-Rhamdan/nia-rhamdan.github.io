@@ -51,7 +51,9 @@ html, body {
   background-image: url(./assets/img/index/background2.png);
   background-repeat: no-repeat;
   background-position: center center;
-  background-size: 100% 100%;
+  /* background-size: 100% 100%;
+   */
+   background-size: contain;
 }
 
 .box3 p {
@@ -66,7 +68,7 @@ html, body {
   border: 1px solid #ead1cc;
   border-radius: 14px;
   width: 230px;
-  padding: 5px;
+  padding: 8px;
   font-size: 15px;
   background-color: #f8e9e2;
   display: flex;
