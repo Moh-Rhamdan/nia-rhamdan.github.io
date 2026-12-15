@@ -44,11 +44,11 @@ html, body {
 
 .box {
   background-color: #fcf3ee;
-  /* height: 100vh; */
+  height: 100vh;
   height: 100dvh;
   overflow: hidden;
   color: #805249;
-  background-image: url(./assets/img/index/background4.png);
+  background-image: url(./assets/img/index/background2.png);
   background-repeat: no-repeat;
   background-position: center center;
   background-size: 100% 100%;
