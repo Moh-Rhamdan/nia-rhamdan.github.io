@@ -8,7 +8,8 @@
   text-align: center;
 }
 
-html, body {
+html,
+body {
   width: 100%;
   height: 100%;
   overflow: hidden;
@@ -53,7 +54,7 @@ html, body {
   background-position: center center;
   /* background-size: 100% 100%;
    */
-   background-size: auto 100%;
+  background-size: auto 100%;
 }
 
 .box3 p {
@@ -76,21 +77,16 @@ html, body {
   align-items: center;
 }
 
-
-
 .card-box1 img {
   width: 30px;
   transform: scalex(-1);
   margin-right: -2px;
 }
 
-
-
 .card-box3 img {
   width: 30px;
   margin-left: -2px;
 }
-
 
 .card {
   height: 100%;
@@ -101,8 +97,6 @@ html, body {
   gap: 1rem;
   min-height: 100vh;
 }
-
-
 
 .box3 p {
   text-align: center;
@@ -119,7 +113,7 @@ html, body {
 .box5 button {
   background-color: #e1777c;
   color: white;
-  border: 1px solid rgba(255, 255, 255,0.9);
+  border: 1px solid rgba(255, 255, 255, 0.9);
   padding: 10px;
   width: 170px;
   border-radius: 15px;
@@ -141,3 +135,9 @@ html, body {
   margin-top: 3px;
 }
 
+/* media query  */
+@media screen and (min-width: 341px) and (max-width: 768px) {
+  .box {
+    background-size: 100% 100%;
+  }
+}
