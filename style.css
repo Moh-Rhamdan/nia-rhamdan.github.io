@@ -4,27 +4,126 @@
   box-sizing: border-box;
 }
 
-.box {
-  background-color: #f3ede2;
-  height: 100vh;
-}
-
-.card {
-  border: 1px solid red;
-  height: 100%;
-  padding: 5rem 5rem;
-  display: grid;
-  gap: 0.3rem;
-}
-
 .box-crd {
-  border: 1px solid red;
+  text-align: center;
+}
+
+/* font google */
+.great-vibes {
+  font-family: "Great Vibes", cursive;
+}
+
+.cormorant-garamond-bold {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: bold;
+}
+
+/* akhir font google */
+
+/* margin top */
+.mt2 {
+  margin-top: 2px;
+}
+/* akhir margin top */
+
+/* fonsize */
+.fs13 {
+  font-size: 13px;
+}
+/* akhir fonsize */
+
+.box {
+  background-color: #fcf3ee;
+  height: 100vh;
+  color: #805249;
+  background-image: url(./assets/img/index/background2.png);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: 100% 100%;
+}
+
+.box3 p {
+  font-size: 13px;
+}
+
+.box4 {
+  display: flex;
+}
+
+.card-box2 {
+  border: 1px solid #ead1cc;
+  border-radius: 14px;
+  width: 230px;
+  padding: 3px;
+  font-size: 15px;
+  background-color: #f8e9e2;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
 }
+
+
+
+.card-box1 img {
+  width: 30px;
+  transform: scalex(-1);
+  margin-right: -2px;
+}
+
+
+
+.card-box3 img {
+  width: 30px;
+  margin-left: -2px;
+}
+
+
+.card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  min-height: 100vh;
+}
+
+
 
 .box3 p {
   text-align: center;
 }
+
+.box2 h3 {
+  font-size: 35px;
+  letter-spacing: 5px;
+  word-spacing: 10px;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.box5 button {
+  background-color: #e1777c;
+  color: white;
+  border: 1px solid rgba(255, 255, 255,0.9);
+  padding: 10px;
+  width: 170px;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(225, 119, 124, 0.5);
+  margin-top: 1rem;
+}
+
+/* logo */
+.box1 img {
+  width: 200px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.card-box2 img {
+  display: block;
+  width: 85px;
+  height: auto;
+  margin-top: 3px;
+}
+
