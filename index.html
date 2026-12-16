@@ -14,11 +14,14 @@
     />
     <!-- akhir font google -->
 
+    <!-- aos -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
     <link rel="stylesheet" href="./style.css" />
   </head>
 
   <body>
-    <div class="box">
+    <div data-aos-duration="2000" data-aos="flip-right" class="box">
       <div class="card">
         <div class="box1 box-crd">
           <h3 class="cormorant-garamond-bold">The Wedding Of</h3>
@@ -59,6 +62,12 @@
         </div>
       </div>
     </div>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
 
     <script>
       // Mengambil nama tamu dari URL
